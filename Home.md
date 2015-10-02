@@ -1,3 +1,0 @@
-Welcome to the CitySlaveGirls-ChicagoDailyTimes1888 wiki!
-
-https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/blob/master/McEnnisWhiteSlaveGirlsOfAmerica_XML/Daube_WhiteSlaveGirlsAmerica_Chapter3.xml
