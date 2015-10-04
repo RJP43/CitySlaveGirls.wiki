@@ -50,7 +50,7 @@ Description:
 [Website Development Folder](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/webDevelopment) holds all of the project files that are used to build the website. For example our XSLT files sit here.    
 
 
-Any inquiries can be directed to the Senior Editor: [Rebecca Parker](https://github.com/RJP43)
+##Any inquiries can be directed to the Senior Editor: [Rebecca Parker](https://github.com/RJP43)
 
 
 
