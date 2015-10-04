@@ -31,6 +31,24 @@ Description:
 * Truncated company titles and abbreviated names   
 * Articles and subtitles are abridged  
 
+## With our Files on GitHub
+
+[Original Articles published in the Chicago Daily Times](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/OriginalArticles_PDF) that still need transcribed. (This folder contains PDF images of the articles photographed by the NYU source.)   
+
+[XML files of the Original Articles published in the Chicago Dailty Times](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/OriginalArticles_XML) that are transcribed, but need converted to TEI.    
+
+[XML files of the McEnnis Source](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/McEnnisWhiteSlaveGirlsOfAmerica_XML) that need converted to the TEI. This folder also contains a file of the [entire book in plain text](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/blob/master/McEnnisWhiteSlaveGirlsOfAmerica_XML/WhiteSlaveGirlsAmerica_CompleteText.xml) (resulting from OCR of the original source) that needs to be finished through mark up.     
+
+[PDF captures of the Berkley Publishing Co. Microfilm](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/WhiteSlaveGirls_PDF) that are currently being processed with OCR technology in order to obtain a plain text. The text will then need marked up using the TEI XML.   
+
+[Research Development](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ResearchDevelopment) houses any new source or biographical research.   
+
+[Proposals and Papers](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Proposals_And_Papers) contains files regarding the presentation of this project.   
+
+[Website Folder](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Website) has all of the files that are used on this project's website. The site is currently available at http://newtfire.org/~rjp43/ and http://nell.obdurodon.org/   
+
+[Website Development Folder](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/webDevelopment) holds all of the project files that are used to build the website (ie. XSLT files and xQuery queries).   
+
 
 
 
