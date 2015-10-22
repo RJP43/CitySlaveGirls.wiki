@@ -23,7 +23,7 @@ Description:
 ### <em>White Slave Girls</em>  
 
 Citation:  
-Nell Nelson [pseud.]. <em>The White Slave Girls of Chicago</em>. (Chicago, IL: Berkley Publishing Co., 1888). Available on microfilm at History of Women: No. 3519. (New Haven, CT: Research Publications Inc., 1976):139.  
+Nell Nelson [pseud.]. <em>The White Slave Girls of Chicago</em>. (Chicago, IL: Barkley Publishing Co., 1888). Available on microfilm at History of Women: No. 3519. (New Haven, CT: Research Publications Inc., 1976):139.  
 
 Description:  
 * Includes majority of the series   
@@ -39,7 +39,7 @@ Description:
 
 [XML files of the McEnnis Source](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/McEnnisWhiteSlaveGirlsOfAmerica_XML) that need converted to the TEI. This folder also contains a file of the [entire book in plain text](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/blob/master/McEnnisWhiteSlaveGirlsOfAmerica_XML/WhiteSlaveGirlsAmerica_CompleteText.xml) (resulting from OCR of the original source) that needs to be finished through mark up.     
 
-[PDF captures of the Berkley Publishing Co. Microfilm](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Anon_WhiteSlaveGirls_PDF) that are currently being processed with OCR technology in order to obtain a plain text version. The text will then need marked up using the TEI XML.   
+[PDF captures and XML of the Barkley Publishing Co. Microfilm](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Anon_WhiteSlaveGirls_PDF) that are currently being debugged of OCR errors and grouped into sections. The text will then need marked up using the TEI XML.   
 
 [Research Development](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ResearchDevelopment) houses any new sources or biographical research.   
 
