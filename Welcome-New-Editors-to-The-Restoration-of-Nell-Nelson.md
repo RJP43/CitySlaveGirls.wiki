@@ -33,15 +33,17 @@ Description:
 
 ## With our Files on GitHub
 
-[Original Articles published in the Chicago Daily Times](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/OriginalArticles_PDF) that still need transcribed. (This folder contains PDF images of the articles photographed by the NYU source.)   
+[Original Articles published in the Chicago Daily Times](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ChicagoTimes_CSG_PDFandOldXML) that still need transcribed. (This folder contains PDF images of the articles photographed by the NYU source.) This folder also has the OLD XML files of the original articles using the non-TEI markup!
 
-[XML files of the Original Articles published in the Chicago Dailty Times](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/OriginalArticles_XML) that are transcribed, but need converted to TEI.    
+[XML files of the Original Articles published in the Chicago Dailty Times](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ChicagoTimes_CSG_XML) that are transcribed and converted to TEI. ***Need to continue TEI mark-up and Fix TEI Headers   
 
-[XML files of the McEnnis Source](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/McEnnisWhiteSlaveGirlsOfAmerica_XML) that need converted to the TEI. This folder also contains a file of the [entire book in plain text](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/blob/master/McEnnisWhiteSlaveGirlsOfAmerica_XML/WhiteSlaveGirlsAmerica_CompleteText.xml) (resulting from OCR of the original source) that needs to be finished through mark up.     
+[XML files of the McEnnis Source](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/McEnnis_WSGFA_XML) that are converted to the TEI. This folder also containts an image of the original table featured in Chapter 1 and Alex Mielnicki's Document explaining the reworking of the table's XML that needs to be done!!! ***Need to continue TEI mark-up and Fix TEI Headers!!!
 
-[PDF captures and XML of the Barkley Publishing Co. Microfilm](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Anon_WhiteSlaveGirls_PDF) that are currently being debugged of OCR errors and grouped into sections. The text will then need marked up using the TEI XML.   
+[Original Plain Text of the McEnnis Source and OLD XML files!](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/McEnnis_WSGFA_TEXTandOldXML).This folder contains a file of the [entire book in plain text](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/blob/master/McEnnis_WSGFA_PDFandOldXML/McEnnisCompleteText.xml) (resulting from OCR of the original source) that needs chapters 4-end transferred into TEI XML.     
 
-[Research Development](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ResearchDevelopment) houses any new sources or biographical research.   
+[PDF captures and XML of the Barkley Publishing Co. Microfilm](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Anon_WSG). This folder contains a collection of all the XML files that have been transferred into TEI XML as well as the original PDF images. ***Need to continue TEI mark-up and Fix TEI Headers!!! 
+
+[Research Development](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ResearchDevelopment) houses any new sources, biographical research, or text that aid in the research of Nell Nelson and/or the series.   
 
 [Proposals and Papers](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Proposals_And_Papers) contains files regarding the presentation of this project.   
 
