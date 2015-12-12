@@ -39,7 +39,7 @@ Description:
 
 [XML files of the McEnnis Source](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/McEnnis_WSGFA_XML) that are converted to the TEI. This folder also containts an image of the original table featured in Chapter 1 and Alex Mielnicki's Document explaining the reworking of the table's XML that needs to be done!!! ***Need to continue TEI mark-up and Fix TEI Headers!!!
 
-[Original Plain Text of the McEnnis Source and OLD XML files!](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/McEnnis_WSGFA_TEXTandOldXML).This folder contains a file of the [entire book in plain text](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/blob/master/McEnnis_WSGFA_PDFandOldXML/McEnnisCompleteText.xml) (resulting from OCR of the original source) that needs chapters 4-end transferred into TEI XML.     
+[Original Plain Text of the McEnnis Source and OLD XML files!](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/McEnnis_WSGFA_TEXTandOldXML).This folder contains a file of the [entire book in plain text](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/blob/master/McEnnis_WSGFA_TEXTandOldXML/McEnnisCompleteText.xml) (resulting from OCR of the original source) that needs chapters 4-end transferred into TEI XML.     
 
 [PDF captures and XML of the Barkley Publishing Co. Microfilm](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Anon_WSG). This folder contains a collection of all the XML files that have been transferred into TEI XML as well as the original PDF images. ***Need to continue TEI mark-up and Fix TEI Headers!!! 
 
