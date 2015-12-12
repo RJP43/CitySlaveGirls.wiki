@@ -35,7 +35,7 @@ Description:
 
 [Original Articles published in the Chicago Daily Times](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ChicagoTimes_CSG_PDFandOldXML) that still need transcribed. (This folder contains PDF images of the articles photographed by the NYU source.) This folder also has the OLD XML files of the original articles using the non-TEI markup!
 
-[XML files of the Original Articles published in the Chicago Dailty Times](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ChicagoTimes_CSG_XML) that are transcribed and converted to TEI. ***Need to continue TEI mark-up and Fix TEI Headers   
+[XML files of the Original Articles published in the Chicago Daily Times](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ChicagoTimes_CSG_XML) that are transcribed and converted to TEI. ***Need to continue TEI mark-up and Fix TEI Headers   
 
 [XML files of the McEnnis Source](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/McEnnis_WSGFA_XML) that are converted to the TEI. This folder also containts an image of the original table featured in Chapter 1 and Alex Mielnicki's Document explaining the reworking of the table's XML that needs to be done!!! ***Need to continue TEI mark-up and Fix TEI Headers!!!
 
