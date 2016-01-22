@@ -34,9 +34,20 @@ resp="#yourInitials" :arrow_right: the hash tag is a reference indicator to the 
 ###Rule #2  
 >Coding idiosyncratic and standard spellings:   
   
->>`At one side of the west wall, separated by a ten-foot pine partition, was the toilet-room containing an iron <choice><sic>zinc</sic><reg resp="#rjp">sink</reg></choice> with one faucet of running water.`  
+>>Example:  
+`At one side of the west wall, separated by a ten-foot pine partition, was the toilet-room containing an iron <choice><sic>zinc</sic><reg resp="#rjp">sink</reg></choice> with one faucet of running water.`  
   
   
-###Rule #3
+###Rule #3  
+>  
+  
+>>Example:  
+`A <seg>pale-faced <w type="noun" ana="#workingGirl">Hannah</w> refused to stitch the dress. The lazy <w type="noun" ana="#foreperson">foreman</w> yelled at her, "You are <seg><w type="adj" subtype="poss" ana="#foreperson">my</w <w type="adj" ana="lazy">laziest</w> <w type="noun" ana="#workingGirl">stitcher</w></seg>".`  
+  
+  
+###Rule #4  
+>  
+  
+>>
   
 
