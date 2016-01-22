@@ -25,7 +25,7 @@ agent="torn"
   
 `<supplied>`  
 * `@resp` :arrow_right: *declaration of who is responsible for the interpretation of text*  
-resp="#yourInitials" :arrow_right: *the # is a reference indicator to the xml:id that each editor should have in our site index  
+resp="#yourInitials" :arrow_right: *the # is a reference indicator to the xml:id that each editor should have in our site index*  
   
 >>Example:  
 `<damage agent="blurred" unit="word" quantity="9"/><unclear><supplied resp="#rjp">your best guess here to what the text says</supplied></unclear>`  
@@ -47,7 +47,7 @@ resp="#yourInitials" :arrow_right: *the # tag is a reference indicator to the xm
   
   
 ###Rule #3  
->Word Binding:
+>Word Binding:  
   
 >>Example:  
 `A <seg><w type="adj" ana="pale-faced">pale-faced</w> <w type="noun" ana="#workingGirl">Hannah</w></seg refused to stitch the dress. The <seg><w type="adj" ana="lazy">lazy</w> <w type="noun" ana="#foreperson">foreman</w></seg> yelled at her, "You are <seg><w type="adj" subtype="poss" ana="#foreperson">my</w <w type="adj" ana="lazy">laziest</w> <w type="noun" ana="#workingGirl">stitcher</w></seg>".`  
