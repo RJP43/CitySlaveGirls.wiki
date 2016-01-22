@@ -14,25 +14,29 @@ Explanation of Attributes:
 `<damage>`  
 * `@unit` values  
 unit="word"  
-unit="chars" Comment: missing "characters" of a word  
+unit="chars" :arrow_right: missing "characters" of a word  
 unit="sentence"  
 * `@quantity` values  
-quantity="#" Comment: referring to the previously determined unit -- how many units are unclear?  
-* `@agent` values  
-agent="smudge"  
-agent="blurred" Comment: poor photographic image quality  
+quantity="#" :arrow_right: referring to the previously determined unit -- how many units are unclear?  
+* `@agent` values    
+agent="blurred" :arrow_right: poor photographic image quality  
 agent="fold"  
 agent="torn"  
   
 `<supplied>`  
-* `@resp` Comment: declaration of who is responsible for the interpretation of text  
-resp="#yourInitials" Comment: the hash tag is a reference indicator to the xml:id that each editor should have in the site index  
+* `@resp` :arrow_right: declaration of who is responsible for the interpretation of text  
+resp="#yourInitials" :arrow_right: the hash tag is a reference indicator to the xml:id that each editor should have in the site index  
   
 >>Example:  
-`<damage agent="smudge" unit="word" quantity="9"/><unclear><supplied resp="#rjp">your best guess here to what the text says</supplied></unclear>`  
+`<damage agent="blurred" unit="word" quantity="9"/><unclear><supplied resp="#rjp">your best guess here to what the text says</supplied></unclear>`  
   
   
 ###Rule #2  
 >Coding idiosyncratic and standard spellings:   
+  
+>>`At one side of the west wall, separated by a ten-foot pine partition, was the toilet-room containing an iron <choice><sic>zinc</sic><reg resp="#rjp">sink</reg></choice> with one faucet of running water.`  
+  
+  
+###Rule #3
   
 
