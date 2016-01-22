@@ -1,6 +1,6 @@
-Welcome to the CitySlaveGirls wiki!
+#Welcome to the CitySlaveGirls wiki!
 
-# This is home to The Restoration of Nell Nelson project!
+This is the home to "The Restoration of Nell Nelson" project!
 
 This is a public work space to experiment with coding and digitizing the "City Slave Girls" series of 1888.
 The original publication was in the Chicago Times and was authored by a woman under the pseudonym Nell Nelson.  
