@@ -34,7 +34,7 @@ resp="#yourInitials" :arrow_right: the hash tag is a reference indicator to the 
 ###Rule #2  
 >Coding idiosyncratic and standard spellings:   
   
-Use the `<choice>` element for when the author of the text uses an unfamiliar spelling of a word. We do this so we don't think the oddities are typos in the transcription. Follow `<choice>` with `<sic>`, which contains the word as it appears in the original text. Then put`<reg>`, which contains your correction indicating the more modern or known spelling of the word
+Use the `<choice>` element for when the author of the text uses an unfamiliar spelling of a word. We do this so we don't think the oddities are typos in the transcription. Follow `<choice>` with `<sic>`, which contains the word as it appears in the original text. Then put `<reg>`, which contains your correction indicating the more modern or known spelling of the word.
 
 Explanation of Attributes:   
   
@@ -47,7 +47,7 @@ resp="#yourInitials" :arrow_right: the hash tag is a reference indicator to the 
   
   
 ###Rule #3  
->  
+>Word Binding:
   
 >>Example:  
 `A <seg><w type="adj" ana="pale-faced">pale-faced</w> <w type="noun" ana="#workingGirl">Hannah</w></seg refused to stitch the dress. The <seg><w type="adj" ana="lazy">lazy</w> <w type="noun" ana="#foreperson">foreman</w></seg> yelled at her, "You are <seg><w type="adj" subtype="poss" ana="#foreperson">my</w <w type="adj" ana="lazy">laziest</w> <w type="noun" ana="#workingGirl">stitcher</w></seg>".`  
