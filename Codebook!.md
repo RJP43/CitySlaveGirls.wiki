@@ -34,6 +34,14 @@ resp="#yourInitials" :arrow_right: the hash tag is a reference indicator to the 
 ###Rule #2  
 >Coding idiosyncratic and standard spellings:   
   
+Use the `<choice>` element for when the author of the text uses an unfamiliar spelling of a word. We do this so we don't think the oddities are typos in the transcription. Follow `<choice>` with `<sic>`, which contains the word as it appears in the original text. Then put`<reg>`, which contains your correction indicating the more modern or known spelling of the word
+
+Explanation of Attributes:   
+  
+`<reg>`  
+* `@resp` :arrow_right: declaration of who is responsible for the interpretation of text  
+resp="#yourInitials" :arrow_right: the hash tag is a reference indicator to the xml:id that each editor should have in the site index  
+    
 >>Example:  
 `At one side of the west wall, separated by a ten-foot pine partition, was the toilet-room containing an iron <choice><sic>zinc</sic><reg resp="#rjp">sink</reg></choice> with one faucet of running water.`  
   
@@ -42,7 +50,7 @@ resp="#yourInitials" :arrow_right: the hash tag is a reference indicator to the 
 >  
   
 >>Example:  
-`A <seg>pale-faced <w type="noun" ana="#workingGirl">Hannah</w> refused to stitch the dress. The lazy <w type="noun" ana="#foreperson">foreman</w> yelled at her, "You are <seg><w type="adj" subtype="poss" ana="#foreperson">my</w <w type="adj" ana="lazy">laziest</w> <w type="noun" ana="#workingGirl">stitcher</w></seg>".`  
+`A <seg><w type="adj" ana="pale-faced">pale-faced</w> <w type="noun" ana="#workingGirl">Hannah</w></seg refused to stitch the dress. The <seg><w type="adj" ana="lazy">lazy</w> <w type="noun" ana="#foreperson">foreman</w></seg> yelled at her, "You are <seg><w type="adj" subtype="poss" ana="#foreperson">my</w <w type="adj" ana="lazy">laziest</w> <w type="noun" ana="#workingGirl">stitcher</w></seg>".`  
   
   
 ###Rule #4  
