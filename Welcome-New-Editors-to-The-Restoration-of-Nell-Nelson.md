@@ -47,7 +47,7 @@ Description:
 
 [Proposals and Papers](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Proposals_And_Papers) contains files regarding the presentation of this project.   
 
-[Website Folder](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Website) has all of the files that are used on this project's website. The site is currently available at http://newtfire.org/~rjp43/ and http://nell.obdurodon.org/  
+[Website Folder](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Website) has all of the files that are used on this project's website. The site is currently available at http://nelson.newtfire.org/ and http://nell.obdurodon.org/  
 
 [Website Development Folder](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/webDevelopment) holds all of the project files that are used to build the website. For example our XSLT files sit here.    
 
