@@ -10,22 +10,29 @@ Your reading should sit within the `<unclear><supplied>...your reading...</suppl
 If you cannot read the text at all still provide the `<damage>` tag and follow it with a self-closing `<unclear/>` leaving out the `<supplied>`. 
 
 Explanation of Attributes:   
+  
 `<damage>`  
-   * `@unit` values    
-     unit="word" 
-     unit="chars" Comment: missing "characters" of a word       
-     unit="sentence"  
-   * `@quantity` values  
-     quantity="#" Comment: referring to the previously determined unit -- how many units are unclear?    
-   * `@agent` values  
-     agent="smudge"  
-     agent="blurred" Comment: poor photographic image quality  
-     agent="fold"  
-     agent="torn"  
-
- `<supplied>`  
-    * `@resp` Comment: declaration of who is responsible for the interpretation of text  
-     resp="#yourInitials" Comment: the hash tag is a reference indicator to the xml:id that each editor should have in the site index  
-
+* `@unit` values  
+unit="word"  
+unit="chars" Comment: missing "characters" of a word  
+unit="sentence"  
+* `@quantity` values  
+quantity="#" Comment: referring to the previously determined unit -- how many units are unclear?  
+* `@agent` values  
+agent="smudge"  
+agent="blurred" Comment: poor photographic image quality  
+agent="fold"  
+agent="torn"  
+  
+`<supplied>`  
+* `@resp` Comment: declaration of who is responsible for the interpretation of text  
+resp="#yourInitials" Comment: the hash tag is a reference indicator to the xml:id that each editor should have in the site index  
+  
 >>Example:  
 `<damage agent="smudge" unit="word" quantity="9"/><unclear><supplied resp="#rjp">your best guess here to what the text says</supplied></unclear>`  
+  
+  
+###Rule #2  
+>Coding idiosyncratic and standard spellings:   
+  
+
