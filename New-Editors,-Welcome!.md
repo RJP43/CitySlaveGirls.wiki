@@ -33,23 +33,21 @@ Description:
 
 ## With our Files on GitHub
 
-[Original Articles published in the Chicago Daily Times](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ChicagoTimes_CSG_PDFandOldXML) that still need transcribed. (This folder contains PDF images of the articles photographed by the NYU source.) This folder also has the OLD XML files of the original articles using the non-TEI markup!
-
-[XML files of the Original Articles published in the Chicago Daily Times](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ChicagoTimes_CSG_XML) that are transcribed and converted to TEI. ***Need to continue TEI mark-up and Fix TEI Headers   
-
-[XML files of the McEnnis Source](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/McEnnis_WSGFA_XML) that are converted to the TEI. This folder also containts an image of the original table featured in Chapter 1 and Alex Mielnicki's Document explaining the reworking of the table's XML that needs to be done!!! ***Need to continue TEI mark-up and Fix TEI Headers!!!
-
-[Original Plain Text of the McEnnis Source and OLD XML files!](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/McEnnis_WSGFA_TEXTandOldXML).This folder contains a file of the [entire book in plain text](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/blob/master/McEnnis_WSGFA_TEXTandOldXML/McEnnisCompleteText.xml) (resulting from OCR of the original source) that needs chapters 4-end transferred into TEI XML.     
-
-[PDF captures and XML of the Barkley Publishing Co. Microfilm](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Anon_WSG). This folder contains a collection of all the XML files that have been transferred into TEI XML as well as the original PDF images. ***Need to continue TEI mark-up and Fix TEI Headers!!! 
-
-[Research Development](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ResearchDevelopment) houses any new sources, biographical research, or text that aid in the research of Nell Nelson and/or the series.   
+[Original Articles published in the _Chicago Times_](https://github.com/RJP43/CitySlaveGirls/tree/master/Nelson_CSG)
+  
+Where the [XML files of the Original Articles published in the _Chicago Times_](https://github.com/RJP43/CitySlaveGirls/tree/master/Nelson_CSG/CSG_XML) get saved.
+  
+[McEnnis Text, PDFs, and old XML](https://github.com/RJP43/CitySlaveGirls/tree/master/McEnnis_WSGFA)
+  
+[Barkley Publishing Co. XML and PDFs](https://github.com/RJP43/CitySlaveGirls/tree/master/Anon_WSG)
+  
+[Research Development](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/ResearchDevelopment) houses any undeveloped sources, biographical research, or texts that aid in the research of Nell Nelson and/or the series.   
 
 [Proposals and Papers](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Proposals_And_Papers) contains files regarding the presentation of this project.   
 
 [Website Folder](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/Website) has all of the files that are used on this project's website. The site is currently available at http://nelson.newtfire.org/ and http://nell.obdurodon.org/  
 
-[Website Development Folder](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/webDevelopment) holds all of the project files that are used to build the website. For example our XSLT files sit here.    
+[Website Development Folder](https://github.com/RJP43/CitySlaveGirls-ChicagoDailyTimes1888/tree/master/webDevelopment) holds all of the project files that are used to build the website. For example, our XSLT files sit here.    
 
 
 ##Any inquiries can be directed to the Senior Editor: [Rebecca Parker](https://github.com/RJP43)
