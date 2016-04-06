@@ -1,7 +1,7 @@
 #Project Codebook
 Here is where you can find all of the rules governing the markup we use on this project. 
 
-###Rule #1
+###Rule #1 UNCLEAR TEXT
 >Coding text that is unreadable or difficult to transcribe: 
     
 Use the `<damage>` element for when some aspect of the text is difficult to read. 
@@ -31,7 +31,7 @@ resp="#yourInitials" :arrow_right: *the # is a reference indicator to the xml:id
 `<damage agent="blurred" unit="word" quantity="9"/><unclear><supplied resp="#rjp">your best guess here to what the text says</supplied></unclear>`  
   
   
-###Rule #2  
+###Rule #2 ODD SPELLING
 >Coding idiosyncratic and standard spellings:   
   
 Use the `<choice>` element for when the author of the text uses an unfamiliar spelling of a word. We do this so we don't think the oddities are typos in the transcription. Follow `<choice>` with `<sic>`, which contains the word as it appears in the original text. Then put `<reg>`, which contains your correction indicating the more modern or known spelling of the word.
@@ -39,18 +39,28 @@ Use the `<choice>` element for when the author of the text uses an unfamiliar sp
 Explanation of Attributes:   
   
 `<reg>`  
-* `@resp` :arrow_right: declaration of who is responsible for the interpretation of text  
-resp="#yourInitials" :arrow_right: *the # tag is a reference indicator to the xml:id that each editor should have in our site index*  
+* `@resp` :arrow_right: *declaration of who is responsible for the interpretation of text*  
+resp="#yourInitials" :arrow_right: *the `#` is a reference indicator to the xml:id that each editor should have in our site index*  
     
 >>Example:  
 `At one side of the west wall, separated by a ten-foot pine partition, was the toilet-room containing an iron <choice><sic>zinc</sic><reg resp="#rjp">sink</reg></choice> with one faucet of running water.`  
   
   
-###Rule #3  
->Word Binding:  
+###Rule #3  GRAMMATICAL MARKUP
+>Word Binding:
+  
+The only grammatical markup that the project is currently (Spring 2016) using is the processing of possessive adjectives and the associated noun. Each word is wrapped in a `<w>` element, the group of words then sits inside of a `<phr>` element. In order to give context to these groupings we also grab as much of the surrounding text necessary to make sense of who is the agent and object of the grouping and place this inside of a `<seg>` element.
+  
+Explanation of Attributes:  
+`<w>`  
+*  `@type` :arrow_right: *declares the type of word  :arrow_right: values can only be `"adj"` for adjective or `"noun"` for noun*  
+*  `@subtype` :arrow_right: *on an adjective gets the value `"poss"` for possessive*
+`@subtype` :arrow_right: *on a noun only exists when the object of the noun is an indirect reference to something/someone defined in the site index and gets the value `"refTo"` for reference to; otherwise, there is no declaration of this attribute*
+*  @ana :arrow_right: *on an adjective indicates what entity from the site index (orgName xml:id, name xml:id, archetype xml:id) holds possession*
+@ana :arrow_right: *on a noun only exists when the noun is an indirect or direct reference to something/someone defined in the site index*
   
 >>Example:  
-`A <seg><w type="adj" ana="pale-faced">pale-faced</w> <w type="noun" ana="#workingGirl">Hannah</w></seg refused to stitch the dress. The <seg><w type="adj" ana="lazy">lazy</w> <w type="noun" ana="#foreperson">foreman</w></seg> yelled at her, "You are <seg><w type="adj" subtype="poss" ana="#foreperson">my</w <w type="adj" ana="lazy">laziest</w> <w type="noun" ana="#workingGirl">stitcher</w></seg>".`  
+` 
   
   
 ###Rule #4  
