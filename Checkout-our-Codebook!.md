@@ -139,7 +139,7 @@ In order to give context to these groupings we also grab as much of the surround
 Use the `<app>` element to hold the two distinct readings, `<rdg>`, for each source text.  
 In the a `<rdg>` specify which source is associated with the particular reading in the `@wit` attribute.  
 For versioning that occurs on a persName, orgName, etc. place the other inline element outside of the `<app>` and `<rdg>` elements.
-If entire sections (paragraphs, headlines, etc.) are missing from one text place the `<app>` and first `<rdg>` `@wit` pointing to the avaqilable text inside of the structural markup element (`<p>`, `<item>`, etc.) then at the end before the closing structural element tag add an empty `<rdg>` element with the `@wit` of the source text that is missing the text.  
+If entire sections (paragraphs, headlines, etc.) are missing from one text place the `<app>` and first `<rdg>` `@wit` pointing to the available text inside of the structural markup element (`<p>`, `<item>`, etc.) then at the end before the closing structural element tag add an empty `<rdg>` element with the `@wit` of the source text that is missing the text.  
   
 ####Explanation of Attributes:  
   
