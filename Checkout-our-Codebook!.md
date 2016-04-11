@@ -260,7 +260,7 @@ For all other quoted text use the `<hi>` elements specifying whether the quotati
         rend="double"  
   
 >>**Examples:**  
->>`<said who="#workingGirl" ana="female">Yes, it's awful hot up here</said>, my neighbor remarked <said who="#workingGirl" ana="female">but this is nothing to the cold. In the winter we work with out cloaks on always till noon, and lots of times I have kept my overshoes on all day.</said>`  
+>>`<said who="#workingGirl" ana="female">Yes, it's awful hot up here</said>, my neighbor remarked <said who="#workingGirl" ana="female">but this is nothing to the cold. In the winter we work with our cloaks on always till noon, and lots of times I have kept my overshoes on all day.</said>`  
   
 >>````<p><said who="#employer" ana="male">I can't take any but experienced help.</said></p>
                         <p><said who="#nellNelson" ana="female">How much?</said></p>
