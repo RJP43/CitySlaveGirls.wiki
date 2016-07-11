@@ -218,10 +218,10 @@ Use the `<name>` element to mark references to the newspaper (_The Chicago Times
         resp="#employer" :arrow_right: **owners of establishments (includes familial ties)**  
         resp="#benefactor" :arrow_right: **specific archetype seen in [article 1888-08-02](https://github.com/RJP43/CitySlaveGirls/blob/master/Nelson_CSG/CSG_XML/1888-08-02-ChTimes.xml)**  
         resp="#foreperson" :arrow_right: **any employee that is either recognized as a foreperson or given rank over other employees**  
-        resp="#promMen" :arrow_right: **men mentioned prominent either directly in the text or alluded to**  
-        resp="#promWomen" :arrow_right: **wommen mentioned prominent either directly in the text or alluded to**  
+        resp="#promMen" :arrow_right: **men mentioned as prominent either directly in the text or alluded to**  
+        resp="#promWomen" :arrow_right: **women mentioned as prominent either directly in the text or alluded to**  
         resp="#reporter" :arrow_right: **used when Nelson is def. not reporting or if context for reported information is unclear**  
-        resp="#unidentified" :arrow_right: **men mentioned prominent either directly in the text or alluded to**  
+        resp="#unidentified" :arrow_right: **when unclear or unknown who is being referenced**  
   
 `<name>`  
 * `@ref` values:  **declaration of site index reference**  
