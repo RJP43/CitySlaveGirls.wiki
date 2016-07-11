@@ -1,9 +1,9 @@
 #Project Codebook  
 Here is where you can find all of the rules governing the markup we use on this project.  
-For ease of reading the examples for each rule only contain the markup discussed in that particular rule.  
+For ease of reading, the examples for each rule only contain the markup discussed in that particular rule.  
 Please refer to any of our [complete articles](https://github.com/RJP43/CitySlaveGirls/tree/master/Nelson_CSG/CSG_XML) for example of full text markup!
 Our markup follows [TEI P5: Guidelines for Electronic Text Encoding and Interchange](http://www.tei-c.org/Guidelines/P5/).
-All articles also get associated with our [project schematron](https://github.com/RJP43/CitySlaveGirls/blob/master/webDevelopment/nelsonSchematron.sch).
+All articles get associated with our [project schematron](https://github.com/RJP43/CitySlaveGirls/blob/master/webDevelopment/nelsonSchematron.sch).
 These rules are not listed in a particular order of importance. 
 **Transcribers and encoders should read the entire codebook before beginning!**
   
