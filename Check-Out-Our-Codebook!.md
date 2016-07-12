@@ -62,7 +62,9 @@ Please start transcriptions using [our template](https://github.com/RJP43/CitySl
 </TEI>
 
 ````
-  
+ 
+m-dash/hyphen: You are permitted to either use the hyphen on the keyboard or this uni-code (`&#8212;`) to represent the single dash that sometimes appears to divide and connect words. 
+ 
 ###Rule #1 UNCLEAR Text
 >Coding text that is unreadable or difficult to transcribe:  
   
