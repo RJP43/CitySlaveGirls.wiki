@@ -223,6 +223,7 @@ Use the `<name>` element to mark references to the newspaper (_The Chicago Times
         resp="#promMen" :arrow_right: **men mentioned as prominent either directly in the text or alluded to**  
         resp="#promWomen" :arrow_right: **women mentioned as prominent either directly in the text or alluded to**  
         resp="#reporter" :arrow_right: **used when Nelson is def. not reporting or if context for reported information is unclear**  
+        resp="#inspector" :arrow_right: **health department inspector**
         resp="#unidentified" :arrow_right: **when unclear or unknown who is being referenced**  
   
 `<name>`  
