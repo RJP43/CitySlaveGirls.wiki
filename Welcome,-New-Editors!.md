@@ -1,6 +1,6 @@
 # -- Getting Oriented --
 
-## With Our Sources:
+## Our Sources:
 
 ### "City Slave Girls" <em>Chicago Daily Times</em> Series 
 
@@ -31,7 +31,7 @@ Description:
 * Truncated company titles and abbreviated names   
 * Articles and subtitles are abridged  
 
-## With our Files on GitHub
+## Our Files on GitHub
 
 [Original Articles published in the _Chicago Times_](https://github.com/RJP43/CitySlaveGirls/tree/master/Nelson_CSG)
   
